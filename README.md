@@ -3,6 +3,7 @@
 4·5파트 합주 음원을 악기 종류별로 분리하는 SynthSOD X-UMX 기반 프로젝트입니다.
 
 - 홈페이지: https://www.chopss.kr/ensemble/index.html
+- 모델 실험과 음원 비교: https://www.chopss.kr/ensemble/research.html
 - 개인 GitHub: https://github.com/c-peace/ensemble-separation-challenge-2026
 - [소용량 샘플 ZIP · 6.02 MB](https://raw.githubusercontent.com/c-peace/ensemble-separation-challenge-2026/main/samples/sample-dataset.zip) — GitHub에 포함, 각 데이터셋 5초의 혼합음과 정답
 - [코드 ZIP](https://www.chopss.kr/ensemble/downloads/code.zip)
